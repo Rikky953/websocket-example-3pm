@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WebSocket Test</title>
+</head>
+<body>
+  <script>
+    const ws = new WebSocket('ws://localhost:8802');
+
+    ws.addEventListener('open', () => {
+      console.log('Connection established');
+      ws.send('Hello there');
+    });
+  </script>
+</body>
+</html>
